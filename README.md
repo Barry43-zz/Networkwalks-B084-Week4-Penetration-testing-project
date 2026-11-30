@@ -72,7 +72,7 @@
 
 <a href="#m3"><span>06</span> M3 — Metadata → Backup → Payroll</a>
 
-<a href="#fix"><span>07</span> Fixes &amp; Remediation</a>
+
 
 </div>
 
@@ -289,7 +289,7 @@ rm -rf /var/www/html/old/
 </div>
 <div class="card" id="fix">
 
-<h2><i>🛠</i> 07 — Remediation Roadmap</h2>
+
 
 <div class="timeline">
 
