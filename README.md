@@ -219,8 +219,7 @@ john --show hash1.txt
 
 <tr><td>patient_report_3.pdf</td><td>RC4 128-bit</td><td>✅ Cracked</td></tr></table>
 
-<div class="shot">📸 EVIDENCE — <code>evidence/m2-john-cracked.png</code> — john --show output</div>
-
+<
 <p class="small" style="color:#8b949e">⚠ Redact real patient names / lab results in the public repo. Show only that decryption succeeded.</p>
 
 <h3>Fix — AES-256 PDF Encryption</h3>
@@ -296,59 +295,21 @@ rm -rf /var/www/html/old/
 
 <div class="timeline">
 
-<div><b>P0 — TODAY:</b> Remove public backup, rotate credentials, audit logs, notify affected staff.</div>
-
-<div><b>P1 — 7 DAYS:</b> Fix SQLi with prepared statements, enforce auth on all report downloads, move PDFs to secure portal with MFA.</div>
-
-<div><b>P1 — 7 DAYS:</b> Re-encrypt PDFs with AES-256, strong random passwords, no PDF-only protection for sensitive data.</div>
-
-<div><b>P2 — 30 DAYS:</b> Strip all metadata, block <code>.sql / .bak / .zip</code> in WAF, add security headers + rate limiting.</div>
-
-<div><b>P2 — 30 DAYS:</b> Retest M1 → M3 and confirm closure.</div>
-
-</div>
-
-</div>
-
 
 
 <div class="card" id="evidence">
 
-<h2><i>🗂</i> 08 — Evidence &amp; Repo Structure</h2>
 
-<pre>mediroza-pentest-report/
-
-├── index.html ← this report (GitHub Pages)
-
-├── README.md
-
-├── evidence/
-
-│ ├── m1-sqli-bypass.png
-
-│ ├── m2-john-cracked.png
-
-│ ├── m3-exiftool.png
-
-│ └── m3-backup.png
-
-└── scripts/ (optional)
-
-├── fix_sqli.py
-
-├── aes256_pdf_encrypt.py
-
-└── scrub_pdf_metadata.py</pre>
 
 <p><b>Methodology:</b> PTES / OWASP Top 10. <b>Tools:</b> Kali, curl, exiftool, qpdf, pdf2john, John, grep, DevTools.</p>
 
-<p style="margin-top:10px;color:#8b949e;font-size:12px">Disclaimer: Controlled educational assessment, Batch B083 Week 4. All personal data redacted in public version. Full unredacted evidence shared privately with instructor / client only. Do not test systems without written permission.</p>
+<p style="margin-top:10px;color:#8b949e;font-size:12px">Disclaimer: Controlled educational assessment, Batch B084 Week 4. All personal data redacted in public version. Full unredacted evidence shared privately with instructor / client only. Do not test systems without written permission.</p>
 
 </div>
 
 
 
-<div class="footer">Mediroza General Hospital — Penetration Testing Report<br>github.com/dripkahlid66-netizen/mediroza-pentest-report &nbsp;|&nbsp; Confidential — Educational Assessment</div>
+
 
 </div>
 
