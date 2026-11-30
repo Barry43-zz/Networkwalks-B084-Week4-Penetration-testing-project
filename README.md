@@ -174,7 +174,8 @@ Password: [anything]</pre>
 
 <p><b>Result:</b> Logged in as admin without valid credentials. Inside the portal, 3 patient pathology PDFs were downloadable.</p>
 
-<div class="shot">📸 EVIDENCE — <br><small>e.g. <code>evidence/m1-sqli-bypass.png</code> — login bypass + portal dashboard</small></div>
+<div class="shot">📸 EVIDENCE<img width="1920" height="891" alt="image" src="https://github.com/user-attachments/assets/f8b13cab-8da4-4c06-8ea6-98195a658d60" />
+ — <br><small>
 
 <h3>Fix — Prepared Statements</h3>
 
