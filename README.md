@@ -74,8 +74,6 @@
 
 <a href="#fix"><span>07</span> Fixes &amp; Remediation</a>
 
-<a href="#evidence"><span>08</span> Evidence / Repo Structure</a>
-
 </div>
 
 </div>
